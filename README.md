@@ -224,8 +224,8 @@ Or just ask in natural language, such as *"summarise this Conservation Managemen
 
 **Use with care.** The commands are a copilot, not a conservator.
 
-- **Draft guidance only.** Every output is a reviewable draft. AI can misread a document or a
-  photo, so check what it tells you against the source.
+- **Preliminary suggestions only.** Every output is a preliminary suggestion for a person to
+  review. AI can misread a document or a photo, so check what it tells you against the source.
 - **Call a professional.** They don't replace a qualified heritage practitioner, a structural
   engineer or statutory heritage advice. Consult one before acting on significant fabric, safety
   or structural concerns, or anything that may need a heritage permit.
