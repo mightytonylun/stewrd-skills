@@ -79,8 +79,8 @@ Plain-language summary of why the place matters, drawn from the documents.
 Recommended works named in the documents but not recorded as completed — with source.
 
 ### Walk-round prompts
-| # | What to check (plain words) | Codes | Risk | Why (source) |
-|---|-----------------------------|-------|------|--------------|
+| # | What to check (a change question) | How to record it | Codes | Risk | Why (source) |
+|---|-----------------------------------|------------------|-------|------|--------------|
 
 ### Source documents
 | Title | Date | Type | Extraction confidence |
@@ -122,6 +122,13 @@ under watch are added after each check-up.
   actions, and anything the documents say to monitor. Never invent a risk.
 - Write each as one thing a person can see or check on a walk, in plain words:
   "After heavy rain, check the corner below Window 8" — not "inspect drainage".
+- **Ask about change, not severity.** Phrase each prompt as a question anyone can answer
+  the same way every time: "Is the stain on the ceiling below the bathroom bigger than
+  last time?" — not "Is the ceiling damaged?". "Is it bigger than last time?" is easy;
+  "Is this serious?" is not. Leave the judgement of seriousness to the Read step.
+- **Say how to record it.** Give each prompt a fixed photo spot or framing ("from the
+  doorway, whole ceiling in frame"), so photos taken months apart can be compared. A
+  rough record taken the same way every time beats a careful record taken once.
 - Tie each prompt to its element codes and a risk tag where one applies: **Water**,
   **Safety**, **Pest**, **Collection**.
 - Mark anything that must not be touched: "look, don't touch" (e.g. suspected asbestos).

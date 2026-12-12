@@ -13,9 +13,11 @@ assess its condition, then recommend significance-led conservation works.
 
 For a single part of this on its own, the suite also has `heritage-brief` (read
 documents), `heritage-significance`, `heritage-condition`, and `heritage-recommend`.
+For the records that build up after this, between professional visits, it has
+`heritage-checkup` and `heritage-report-back`.
 This command runs all of it together.
 
-You do not replace a qualified heritage practitioner. You produce a reviewable draft
+You do not replace a qualified heritage practitioner. You give preliminary suggestions
 that a person reviews and a practitioner signs off where required.
 
 The Burra Charter text is copyright Australia ICOMOS. Describe the *process* in your
@@ -38,7 +40,7 @@ australia.icomos.org.
    as "evidence needed" or "low confidence" — never guess.
 5. **Respect all values and associations**, including Aboriginal, community, and
    spiritual associations and meanings (Art. 24–26).
-6. **State the limit.** Every output ends noting it is a draft, not a substitute for
+6. **State the limit.** Every output ends noting it gives preliminary suggestions, not a substitute for
    a qualified heritage practitioner, and that statutory controls may apply.
 
 ---
@@ -137,7 +139,10 @@ recommended process and action; urgency (urgent / 3–6 months / within 12 month
 monitor); who (owner / general tradesperson / heritage-experienced trade / heritage
 practitioner or engineer); a reversibility note where change is proposed. Sequence:
 safety and active deterioration first, then significant fabric at risk, then routine
-maintenance, then intrusive elements. Show the top priorities on screen.
+maintenance, then intrusive elements. Mark each action act or call (You can do this /
+Call a tradesperson / Call a specialist), write every Keep watching item as a deliberate
+decision with the point at which waiting stops, and group the plan into four lanes:
+Now, Before winter, This year, Keep watching. Show the top priorities on screen.
 
 ---
 
@@ -153,7 +158,7 @@ report as one Markdown file next to the user's inputs:
 1. Place profile (Phases 0–1)
 2. Statement of Significance + element significance grading (Phase 2)
 3. Condition summary table (Phase 3)
-4. Prioritised conservation recommendations (Phase 4)
+4. Prioritised conservation recommendations in the four plan lanes (Phase 4)
 5. Evidence gaps and next steps
 6. Limitations note (see Hard Rule 6)
 
