@@ -1,87 +1,105 @@
-<h1 align="center">STEWRD Skills</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.png">
+    <img src="docs/readme/banner-light.png" alt="STEWRD Skills: read your documents, the setup step of a logbook for a place that tells you what to look after next, and why" width="100%">
+  </picture>
+</h1>
 
 <p align="center">
-  <b>A heritage conservation copilot that puts significance first.</b><br>
-  Five Burra Charter commands for Claude Code that read the documents a place already has,<br>
-  assess its significance and condition, and help decide what conservation works to do.
+  Five Burra Charter commands for Claude Code that read the documents a heritage place already has,<br>
+  assess its significance and condition, and help decide what to look after next, and why.
 </p>
 
 <p align="center">
-  <a href="https://mightytonylun.github.io/stewrd/"><img alt="Part of STEWRD" src="https://img.shields.io/badge/Part%20of-STEWRD-5c6a2b?style=flat-square"></a>
-  <a href="https://github.com/mightytonylun/stewrd-skills/releases"><img alt="Release" src="https://img.shields.io/github/v/release/mightytonylun/stewrd-skills?style=flat-square&color=8b3a2f&label=Release"></a>
-  <img alt="Framework: Burra Charter 2013" src="https://img.shields.io/badge/Framework-Burra%20Charter%202013-8a6f4a?style=flat-square">
-  <img alt="Runs in Claude Code" src="https://img.shields.io/badge/Runs%20in-Claude%20Code-c0a882?style=flat-square">
-  <a href="LICENSE.md"><img alt="Licence: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-6b6b6b?style=flat-square"></a>
+  <a href="https://mightytonylun.github.io/stewrd/"><img alt="Part of STEWRD" src="https://img.shields.io/badge/Part%20of-STEWRD-23201C?style=flat-square"></a>
+  <a href="https://github.com/mightytonylun/stewrd-skills/releases"><img alt="Release" src="https://img.shields.io/github/v/release/mightytonylun/stewrd-skills?style=flat-square&color=5A534A&label=Release"></a>
+  <img alt="Framework: Burra Charter 2013" src="https://img.shields.io/badge/Framework-Burra%20Charter%202013-5A534A?style=flat-square">
+  <img alt="Runs in Claude Code" src="https://img.shields.io/badge/Runs%20in-Claude%20Code-5A534A?style=flat-square">
+  <a href="LICENSE.md"><img alt="Licence: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-5A534A?style=flat-square"></a>
 </p>
 
 <p align="center">
-  <a href="#install"><b>Install</b></a> ·
-  <a href="#the-commands">The commands</a> ·
-  <a href="https://mightytonylun.github.io/stewrd/">STEWRD Heritage Copilot</a>
+  <a href="#install"><b>Install</b></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://mightytonylun.github.io/stewrd/">Open the STEWRD site</a>&nbsp;&nbsp;&nbsp;
+  <a href="https://mightytonylun.github.io/stewrd/agent-1/">Check a photo</a>&nbsp;&nbsp;&nbsp;
+  <a href="https://mightytonylun.github.io/stewrd/demo/">Waller House demo</a>&nbsp;&nbsp;&nbsp;
+  <a href="https://mightytonylun.github.io/stewrd/research.html">Research</a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/mightytonylun/stewrd">STEWRD on GitHub</a>
 </p>
 
 <br>
 
-```mermaid
-flowchart LR
-    B[heritage-brief<br/><i>read the documents</i>] --> S[heritage-significance<br/><i>why it matters</i>]
-    S --> C[heritage-condition<br/><i>what state it is in</i>]
-    C --> R[heritage-recommend<br/><i>what to do, in what order</i>]
-    B -.-> A[heritage-assess<br/><i>all of it, end to end</i>]
-    style A fill:#e6ead3,stroke:#5c6a2b
-    style R fill:#e6ead3,stroke:#5c6a2b
-```
-
-<p align="center"><sub>Significance first, then condition, then works. <code>heritage-assess</code> runs the whole sequence.</sub></p>
-
 > [!NOTE]
-> **Made for the people who care for small, low-resource heritage places.** Community-run
-> historic houses, small religious buildings, inherited listed homes, council assets managed by
-> generalists, and rural sites far from specialist advice. STEWRD Skills is Agent 0 of
-> [STEWRD Heritage Copilot](https://github.com/mightytonylun/stewrd) and runs on its own in
+> **Made for the people who look after heritage places, and the professionals who help them.**
+> Volunteers who open a historic house a couple of days a week, owners who inherited a listed
+> home, committees that keep up a local landmark, and council officers who manage heritage assets
+> without specialist training. STEWRD Skills is the **Read your documents** function of
+> [STEWRD](https://mightytonylun.github.io/stewrd/): a professional runs it once, and its brief and walk-round prompts set up the
+> logbook a custodian keeps on every visit. It works for any kind of place and runs on its own in
 > Claude Code.
 
 <p align="center">
-  <a href="#why-significance-first">Why significance first</a> ·
-  <a href="#the-commands">The commands</a> ·
-  <a href="#install">Install</a> ·
-  <a href="#status">Status</a> ·
-  <a href="#the-stewrd-family">The STEWRD family</a> ·
+  <a href="#where-it-fits-notice-record-read-tend">Notice, Record, Read, Tend</a>&nbsp;&nbsp;&nbsp;
+  <a href="#what-comes-after-the-archive">What comes after the archive?</a>&nbsp;&nbsp;&nbsp;
+  <a href="#why-significance-first">Why significance first</a>&nbsp;&nbsp;&nbsp;
+  <a href="#the-commands">The commands</a>&nbsp;&nbsp;&nbsp;
+  <a href="#install">Install</a>&nbsp;&nbsp;&nbsp;
+  <a href="#status">Status</a>&nbsp;&nbsp;&nbsp;
+  <a href="#stewrd-functions">STEWRD functions</a>&nbsp;&nbsp;&nbsp;
   <a href="#licence-and-credits">Licence</a>
 </p>
 
 <br>
 
-<table>
-  <tr>
-    <td width="25%" valign="top">
-      <h3>📄 Reads what exists</h3>
-      CMPs, condition reports, listings and statements of significance, turned into a plain-English Place Brief.
-    </td>
-    <td width="25%" valign="top">
-      <h3>🏛️ Significance leads</h3>
-      No conservation works are recommended until significance has been assessed.
-    </td>
-    <td width="25%" valign="top">
-      <h3>🔎 Doesn't invent</h3>
-      Extracts and assesses only what the evidence shows. Gaps are flagged, never guessed.
-    </td>
-    <td width="25%" valign="top">
-      <h3>🧩 Use one or all</h3>
-      Each command gives a complete result on its own, or runs the whole assessment end to end.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/divider-dark.png">
+    <img src="docs/readme/divider-light.png" alt="" width="100%">
+  </picture>
+</p>
+
+## Where it fits: Notice, Record, Read, Tend
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/steps-dark.png">
+    <img src="docs/readme/steps-light.png" alt="Notice: walk round. Record: log something. Read: what matters most. Tend: plan the work." width="100%">
+  </picture>
+</p>
+
+STEWRD puts into practice **NRRT** (Notice, Record, Read, Tend), an everyday care cycle for
+custodians who are not specialists. These commands do the thinking that sits behind each step,
+once, from the documents a place already has, so the cycle starts from what the professionals
+already know.
+
+| NRRT | Step on screen | What these commands give it |
+|---|---|---|
+| **Notice** | Walk round | `/heritage-brief` drafts the **walk-round prompts**: plain-words checks for each visit, tied to the documents' own element codes. |
+| **Record** | Log something | `/heritage-condition` rates each part Good, Fair, Poor or Critical, with the same headlines as STEWRD's [Check a photo](https://mightytonylun.github.io/stewrd/agent-1/). |
+| **Read** | What matters most | `/heritage-significance` says which parts matter most and why, so a change is read against what is significant, not only what is broken. |
+| **Tend** | Plan the work | `/heritage-recommend` turns significance and condition into prioritised works, or a deliberate, written decision to leave something alone. |
+
+`/heritage-assess` runs the whole sequence, end to end, into one report.
+
+## What comes after the archive?
+
+**Documented is not the same as delivered.** Heritage is busy making records: digitised
+archives, oral histories, digital twins and Conservation Management Plans. Many places are
+already well documented, and still unread. A plan on a shelf does not pass the story on. People
+do.
+
+These commands are where STEWRD starts on that gap. They take the plan off the shelf and turn it
+into a plain-English brief and walk-round prompts that a volunteer can use on the next visit. What
+fabric is significant, what is vulnerable and what must not be altered then reaches the person
+who actually looks after the place, and each check-up adds to it: a living archive and a living
+management plan. More in the
+[research record](https://mightytonylun.github.io/stewrd/research.html#after-archive).
 
 ## Why significance first
 
-When a heritage professional *has* produced a Conservation Management Plan or a condition
-report, it usually sits in a filing cabinet. What fabric is significant, what is vulnerable
-and what must not be altered never reaches the volunteer who picks up the management task.
-
-And ask a general-purpose AI assistant about an old building with a problem, and it tells you
-how to fix the problem. In conservation that is the wrong order: *what you do to a place is
-decided by what is significant about it*, not by what is broken.
+Ask a general-purpose AI assistant about an old building with a problem, and it tells you how to
+fix the problem. In conservation that is the wrong order: *what you do to a place is decided by
+what is significant about it*, not by what is broken.
 
 Heritage practice has a settled answer. Assess significance **first**, then let it govern every
 later decision. **The Burra Charter**, *The Australia ICOMOS Charter for Places of Cultural
@@ -91,13 +109,34 @@ centre:
 > *Do as much as necessary to care for the place and to make it useable, but otherwise change it
 > as little as possible so that its cultural significance is retained.*
 
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <h3>Reads what exists</h3>
+      CMPs, condition reports, listings and statements of significance, turned into a plain-English Place Brief.
+    </td>
+    <td width="25%" valign="top">
+      <h3>Significance leads</h3>
+      No conservation works are recommended until significance has been assessed.
+    </td>
+    <td width="25%" valign="top">
+      <h3>Doesn't invent</h3>
+      Extracts and assesses only what the evidence shows. Gaps are flagged, never guessed.
+    </td>
+    <td width="25%" valign="top">
+      <h3>Use one or all</h3>
+      Each command gives a complete result on its own, or runs the whole assessment end to end.
+    </td>
+  </tr>
+</table>
+
 ## The commands
 
 Run the whole sequence, or go straight to the one piece of work you need:
 
 1. **`/heritage-brief`: read the documents.** CMPs, condition reports, listings and statements
    of significance become a plain-English **Place Brief**, a structured Place Profile and
-   walk-round prompts.
+   walk-round prompts for the Notice step.
 2. **`/heritage-significance`: why it matters.** Assesses cultural significance against the
    Burra Charter value categories, giving a **Statement of Significance** and element grading.
 3. **`/heritage-condition`: what state it is in.** From photos or notes, a **condition
@@ -106,6 +145,16 @@ Run the whole sequence, or go straight to the one piece of work you need:
    into **prioritised conservation recommendations**.
 
 **`/heritage-assess`** runs all four, end to end, into a **full conservation assessment report**.
+
+```mermaid
+flowchart LR
+    B[heritage-brief<br/><i>read the documents</i>] --> S[heritage-significance<br/><i>why it matters</i>]
+    S --> C[heritage-condition<br/><i>what state it is in</i>]
+    C --> R[heritage-recommend<br/><i>what to do, in what order</i>]
+    B -.-> A[heritage-assess<br/><i>all of it, end to end</i>]
+    style A fill:#EFE6D2,stroke:#9C7A2E
+    style R fill:#EFE6D2,stroke:#9C7A2E
+```
 
 **Independent entry points, one discipline.** The commands are independent, but not
 pick-and-mix: significance still leads. Run `/heritage-recommend` cold and it asks for
@@ -165,9 +214,10 @@ Or just ask in natural language, such as *"summarise this Conservation Managemen
 >   Conservation Management Plan (the Queen Victoria Market CMP, 2003).
 > - **Partly there:** worked examples. There is no complete anonymised `heritage-assess` run in
 >   the repository yet.
-> - **Next:** worked examples for a public building and a cultural landscape; CMP drafting
->   support; Aboriginal cultural heritage handled with appropriate care and protocols;
->   frameworks beyond the Burra Charter; agent environments beyond Claude Code.
+> - **Next:** worked examples for a public building and a cultural landscape; a brief that feeds
+>   STEWRD's planned Catalogue and Place model; CMP drafting support; Aboriginal cultural
+>   heritage handled with appropriate care and protocols; frameworks beyond the Burra Charter;
+>   AI tools beyond Claude Code. See the [STEWRD roadmap](https://mightytonylun.github.io/stewrd/roadmap.html).
 >
 > Release notes are in [CHANGELOG.md](CHANGELOG.md).
 
@@ -196,6 +246,7 @@ accepted under the same licence.
 ```text
 stewrd-skills/
 ├── README.md, CHANGELOG.md, LICENSE.md, NOTICE, ATTRIBUTION.md, CITATION.cff
+├── docs/readme/   banner, steps and divider images for this README
 ├── scripts/sync-references.sh
 └── skills/
     ├── heritage-brief/        SKILL.md + reference/place_profile.md
@@ -212,22 +263,38 @@ the others; `scripts/sync-references.sh --check` reports any copies that have dr
 
 </details>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/divider-dark.png">
+    <img src="docs/readme/divider-light.png" alt="" width="100%">
+  </picture>
+</p>
 
-## The STEWRD family
+## STEWRD functions
 
-STEWRD runs heritage care as a regular check-up around one cycle:
-**Notice → Record → Read → Tend**. These commands are its Agent 0, the one-off setup a
-professional runs from the documents a place already has.
+Each STEWRD function does one job, named for what it does. These commands are the first one.
 
-| | Part | What it's for | Status | Open |
-|:-:|---|---|---|---|
-| **A0** | **Heritage Document Analyser** | `/heritage-brief` here: the Place Brief, a Place Profile that keeps the documents' own element codes, and walk-round prompts for the Notice step of each check-up. | Live | This repository |
-| **A1** | **Condition Assessor** | Photograph an element; the AI rates it with the same four headlines as `/heritage-condition`: Stable (Good), Monitor (Fair), Engage a tradesperson (Poor), Refer to a specialist (Critical). | Live | [Open](https://mightytonylun.github.io/stewrd/agent-1/) |
-| **A2** | **Condition Report Digitiser** | A guided ten-section on-site form for structured condition recording. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-2/) |
-| **A3** | **Maintenance Planner** | Ranks repairs by urgency, cost tier and consequence of inaction. | Planned | [In the demo](https://mightytonylun.github.io/stewrd/demo/) |
-| **A4** | **Archive Organiser** | Structures accumulated records into a discoverable, publishable archive. | Planned | |
-| | **STEWRD Heritage Copilot** | The tools, the Waller House demo and the research, presented at the ICOMOS General Assembly 2026 in Kuching. | Early access | [Website](https://mightytonylun.github.io/stewrd/) · [GitHub](https://github.com/mightytonylun/stewrd) |
+| Function | What it's for | Status | Open |
+|---|---|---|---|
+| **Read your documents**<br><sub>Heritage Document Analyser (A0)</sub> | `/heritage-brief` and the rest of this repository: a plain-English brief, a Place Profile that keeps the documents' own element codes, and the walk-round prompts. Set up once. | Live as a skill | This repository |
+| **Check a photo**<br><sub>Condition Assessor, formerly Agent 1</sub> | Photograph a part of the place; the AI rates it with the same four headlines as `/heritage-condition`. Includes **your logbook**, where you can also **log something** by hand. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-1/) |
+| **Fill in a condition report**<br><sub>Condition Report Digitiser, formerly Agent 2</sub> | A guided ten-section form for the site visit. Works offline. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-2/) |
+| **Walk round** | Today's prompts on a phone, ticking off each part of the place. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
+| **What matters most**<br><sub>Maintenance Planner (A3)</sub> | Ranks repairs by urgency, cost and the risk of leaving them. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
+| **Plan the work** | A care plan of small jobs, or deliberate non-action. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
+| **Catalogue**<br><sub>replaces the Archive Organiser (A4)</sub> | Management files, drawings, objects and photos, each linked to the part of the place it is about. | Planned | |
+| **Place model** | A simple digital model of the place, a light digital twin, that its parts and records hang on. | Planned | |
+
+The [STEWRD site](https://mightytonylun.github.io/stewrd/) has the tools, the Waller House demo, the
+[research record](https://mightytonylun.github.io/stewrd/research.html) and the [roadmap](https://mightytonylun.github.io/stewrd/roadmap.html). The code is at
+[github.com/mightytonylun/stewrd](https://github.com/mightytonylun/stewrd).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/readme/divider-dark.png">
+    <img src="docs/readme/divider-light.png" alt="" width="100%">
+  </picture>
+</p>
 
 ## Licence and credits
 

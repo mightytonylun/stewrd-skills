@@ -6,7 +6,7 @@ separate axis from significance.
 
 Each level has a short **headline**: the response wording a volunteer acts on. Lead
 with the headline, then the grade: "Engage a tradesperson · Poor". The same four
-headlines are used in STEWRD Agent 1 (Condition Assessor).
+headlines are used in STEWRD's Check a photo tool.
 
 When uncertain between two levels, choose the more severe one.
 

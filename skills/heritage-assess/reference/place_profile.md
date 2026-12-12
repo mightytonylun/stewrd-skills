@@ -115,7 +115,7 @@ Avoid jargon. Where a document uses a technical term, gloss it once.
 The profile ends with a short list of **walk-round prompts**: the things a volunteer
 should look at on every routine check, so the professional's knowledge travels with
 them. In STEWRD's care cycle (Notice → Record → Read → Tend) these prompts are the
-**Notice** step; a professional sets them up once from the documents, and items kept
+**Notice** step (walk round); a professional sets them up once from the documents, and items kept
 under watch are added after each check-up.
 
 - Draw prompts **only** from the documents: known vulnerabilities, outstanding

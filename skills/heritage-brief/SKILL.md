@@ -82,7 +82,7 @@ profile accordingly (group fabric and vulnerabilities by building where relevant
 From the vulnerabilities, outstanding actions and anything the documents say to
 monitor, draft 5–12 **walk-round prompts**: plain-words checks a volunteer can make
 on every routine visit, each tied to its element codes, a risk tag, and its source.
-See `reference/place_profile.md`. In STEWRD these become the prompts for the Notice
+See `reference/place_profile.md`. In STEWRD these become the prompts for the Notice (walk round)
 step of each check-up.
 
 ---
