@@ -4,6 +4,11 @@ Release notes for STEWRD Skills (formerly the heritage-copilot skill pack).
 
 ## Unreleased
 
+- Matched STEWRD's new main line (12 December 2026): STEWRD helps the people who look after
+  heritage places turn the records they already have into a clear next step for care. "Logbook"
+  is now only the name of Check a photo's logbook, not the product description. Banner,
+  function descriptions and Catalogue and Place model ("In the demo") updated to match, and a
+  social preview image added (`docs/readme/social-preview.png`).
 - Brought up to date with today's STEWRD (12 December 2026). The README now leads with STEWRD's
   framing, a logbook for a place that tells you what to look after next, and why; shows where
   each command fits in **NRRT** (Notice, Record, Read, Tend); and adds a "What comes after the
