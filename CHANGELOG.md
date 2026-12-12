@@ -4,6 +4,8 @@ Changes to STEWRD Skills (formerly the heritage-copilot skill pack).
 
 ## Latest
 
+- Links to the STEWRD Tools page, and a Get in touch section with LinkedIn for people who don't
+  use GitHub. The commercial-use contact and ATTRIBUTION.md point there too.
 - No more GitHub Releases: the Release badge and links are gone. Install by cloning the
   repository, as before.
 - Matched STEWRD's new main line (12 December 2026): STEWRD helps the people who look after
