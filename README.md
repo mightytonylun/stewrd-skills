@@ -6,15 +6,15 @@
 </h1>
 
 <p align="center">
-  Five Burra Charter commands for Claude Code that read the documents a heritage place already has,<br>
-  assess its significance and condition, and help decide what to look after next, and why.
+  Eight Burra Charter skills for AI agents that set a heritage place up from the documents it already has,<br>
+  read the records that build up on each visit, and help decide what to look after next, and why.
 </p>
 
 <p align="center">
   <a href="https://mightytonylun.github.io/stewrd/"><img alt="Part of STEWRD" src="https://img.shields.io/badge/Part%20of-STEWRD-23201C?style=flat-square"></a>
   <img alt="Status: early access" src="https://img.shields.io/badge/Status-Early%20access-5A534A?style=flat-square">
   <img alt="Framework: Burra Charter 2013" src="https://img.shields.io/badge/Framework-Burra%20Charter%202013-5A534A?style=flat-square">
-  <img alt="Runs in Claude Code" src="https://img.shields.io/badge/Runs%20in-Claude%20Code-5A534A?style=flat-square">
+  <img alt="Works in: any Agent Skills tool" src="https://img.shields.io/badge/Works%20in-any%20Agent%20Skills%20tool-5A534A?style=flat-square">
   <a href="LICENSE.md"><img alt="Licence: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-5A534A?style=flat-square"></a>
 </p>
 
@@ -35,11 +35,13 @@
 > **Made for the people who look after heritage places, and the professionals who help them.**
 > Volunteers who open a historic house a couple of days a week, owners who inherited a listed
 > home, committees that keep up a local landmark, and council officers who manage heritage assets
-> without specialist training. STEWRD Skills is the **Read your documents** function of
+> without specialist training. STEWRD Skills brings three STEWRD functions, **Read your documents**,
+> **Ask the plan** and **Report back**, to your AI agent. It is part of
 > [STEWRD](https://mightytonylun.github.io/stewrd/), which helps the people who look after heritage places turn the records they
-> already have into a clear next step for care. A professional runs these commands once; the brief
-> and walk-round prompts they draft set up every later visit. They work for any kind of place and
-> run on their own in Claude Code.
+> already have into a clear next step for care. A professional sets a place up once from its
+> documents; custodians then use the same commands with the records from each visit, and pass
+> what they find back up. They work for any kind of place and
+> run on their own in Claude, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents.
 
 <p align="center">
   <a href="#where-it-fits-notice-record-read-tend">Notice, Record, Read, Tend</a>&nbsp;&nbsp;&nbsp;
@@ -71,18 +73,19 @@
 </p>
 
 STEWRD puts into practice **NRRT** (Notice, Record, Read, Tend), an everyday care cycle for
-custodians who are not specialists. These commands do the thinking that sits behind each step,
-once, from the documents a place already has, so the cycle starts from what the professionals
-already know.
+custodians who are not specialists. Some of these commands run once, when a professional sets a
+place up from its documents. The others work with the records that build up on every visit, so
+the cycle keeps drawing on what the professionals already know, and feeds back into it.
 
 | NRRT | Step on screen | What these commands give it |
 |---|---|---|
-| **Notice** | Walk round | `/heritage-brief` drafts the **walk-round prompts**: plain-words checks for each visit, tied to the documents' own element codes. |
-| **Record** | Log something | `/heritage-condition` rates each part Good, Fair, Poor or Critical, with the same headlines as STEWRD's [Check a photo](https://mightytonylun.github.io/stewrd/agent-1/). |
-| **Read** | What matters most | `/heritage-significance` says which parts matter most and why, so a change is read against what is significant, not only what is broken. |
-| **Tend** | Plan the work | `/heritage-recommend` turns significance and condition into prioritised works, or a deliberate, written decision to leave something alone. |
+| **Notice** | Walk round | `/heritage-brief` drafts the **walk-round prompts**: questions about change that anyone can answer the same way every time, each with a fixed photo spot. |
+| **Record** | Log something | `/heritage-condition` rates each part Good, Fair, Poor or Critical, with the same headlines as STEWRD's [Check a photo](https://mightytonylun.github.io/stewrd/agent-1/), and says what changed since last time. |
+| **Read** | What matters most | `/heritage-checkup` reads the records over time: where the place is steady, where it is drifting, and what matters most. `/heritage-significance` says why each part matters. |
+| **Tend** | Plan the work | `/heritage-recommend` and `/heritage-checkup` give a plan of works in four lanes (Now, Before winter, This year, Keep watching), where leaving something alone is a written decision with a point at which waiting stops. `/heritage-living-plan` says what the plan requires before any job starts. |
 
-`/heritage-assess` runs the whole sequence, end to end, into one report.
+Around the cycle, `/heritage-report-back` sends a period of everyday care back to the
+professionals who plan for the place, and `/heritage-assess` runs the full one-off assessment.
 
 ## What comes after the archive?
 
@@ -92,7 +95,10 @@ already well documented, and still unread. A plan on a shelf does not pass the s
 do.
 
 These commands are where STEWRD starts on that gap. They take the plan off the shelf and turn it
-into a plain-English brief and walk-round prompts that a volunteer can use on the next visit. What
+into a plain-English brief and walk-round prompts that a volunteer can use on the next visit, and a
+living plan anyone can ask "I'm about to do this, what applies?". Knowledge travels back up too:
+a report back turns the custodians' records into questions for the next condition report or plan
+review. What
 fabric is significant, what is vulnerable and what must not be altered then reaches the person
 who actually looks after the place, and each check-up adds to it: a living archive and a living
 management plan. More in the
@@ -135,28 +141,51 @@ centre:
 
 ## The commands
 
-Run the whole sequence, or go straight to the one piece of work you need:
+Run the whole sequence, or go straight to the one piece of work you need.
+
+**Set a place up** (usually once, by a professional, from the documents it already has):
 
 1. **`/heritage-brief`: read the documents.** CMPs, condition reports, listings and statements
    of significance become a plain-English **Place Brief**, a structured Place Profile and
    walk-round prompts for the Notice step.
-2. **`/heritage-significance`: why it matters.** Assesses cultural significance against the
+2. **`/heritage-living-plan`: what applies.** Sorts every policy and guideline in the plan by
+   the activities people do, from repairing a wall to holding an event, so anyone can ask
+   **"I'm about to do X, what applies?"** and get just the policies, consents and people to ask.
+3. **`/heritage-significance`: why it matters.** Assesses cultural significance against the
    Burra Charter value categories, giving a **Statement of Significance** and element grading.
-3. **`/heritage-condition`: what state it is in.** From photos or notes, a **condition
-   snapshot** with each element rated Good, Fair, Poor or Critical.
-4. **`/heritage-recommend`: what to do, in what order.** Combines significance and condition
-   into **prioritised conservation recommendations**.
 
-**`/heritage-assess`** runs all four, end to end, into a **full conservation assessment report**.
+**Look after it** (on each visit, or whenever something needs a decision):
+
+4. **`/heritage-condition`: what state it is in.** From photos or notes, a **condition
+   snapshot** with each part rated Good, Fair, Poor or Critical, and what changed since last time.
+5. **`/heritage-checkup`: what the records add up to.** Reads a run of dated records, such as a
+   logbook export from Check a photo, and says where the place is **steady or drifting**, what
+   matters most, and a **plan of works** in four lanes.
+6. **`/heritage-recommend`: what to do, in what order.** Combines significance and condition
+   into **prioritised conservation recommendations**, each marked "you can do this" or "call a
+   tradesperson or specialist".
+
+**Pass it on:**
+
+7. **`/heritage-report-back`: send it back up.** Turns a period of everyday care into a short
+   **report back** for the heritage adviser, committee, funder or next plan review: what was
+   noticed, what changed, what was done or left, and questions for the professional.
+
+**`/heritage-assess`** runs the full one-off assessment (brief, significance, condition,
+recommendations) end to end, into a **full conservation assessment report**.
 
 ```mermaid
 flowchart LR
-    B[heritage-brief<br/><i>read the documents</i>] --> S[heritage-significance<br/><i>why it matters</i>]
+    B[heritage-brief<br/><i>read the documents</i>] --> P[heritage-living-plan<br/><i>what applies</i>]
+    B --> S[heritage-significance<br/><i>why it matters</i>]
     S --> C[heritage-condition<br/><i>what state it is in</i>]
-    C --> R[heritage-recommend<br/><i>what to do, in what order</i>]
-    B -.-> A[heritage-assess<br/><i>all of it, end to end</i>]
+    C --> K[heritage-checkup<br/><i>what the records add up to</i>]
+    K --> R[heritage-recommend<br/><i>what to do, in what order</i>]
+    K --> U[heritage-report-back<br/><i>send it back up</i>]
+    U -.-> B
+    B -.-> A[heritage-assess<br/><i>the full one-off assessment</i>]
     style A fill:#EFE6D2,stroke:#9C7A2E
-    style R fill:#EFE6D2,stroke:#9C7A2E
+    style U fill:#EFE6D2,stroke:#9C7A2E
 ```
 
 **Independent entry points, one discipline.** The commands are independent, but not
@@ -176,36 +205,59 @@ right point for your task; you can't skip the thinking.
 | 3 | **Retain significant fabric.** Repair before replace; prefer reversible change. | Art. 4, 15 |
 | 4 | **Do not invent.** Extract and assess only what the evidence shows; gaps are flagged, never guessed. | — |
 | 5 | **Respect all values,** including Aboriginal, community and spiritual associations. | Art. 24–26 |
-| 6 | **State the limit.** Every output notes it is a draft, not a substitute for a qualified practitioner. | — |
+| 6 | **State the limit.** Every output notes it gives preliminary suggestions, not a substitute for a qualified practitioner. | — |
 
 </details>
 
 ## Install
 
-The commands are packaged for **Claude Code**. Clone the repository and copy them into your
-skills folder:
+The skills follow the open [Agent Skills](https://agentskills.io) format, so they work in most AI
+agents that read skills: Claude, Codex, Cursor, Gemini CLI, GitHub Copilot, OpenCode, Windsurf and
+others. The quickest way is the `skills` installer, which finds the agents on your computer and
+asks where to put them (needs Node.js):
+
+```bash
+npx skills add mightytonylun/stewrd-skills
+```
+
+Or by hand: clone the repository and copy the folders into your agent's skills folder.
 
 ```bash
 git clone https://github.com/mightytonylun/stewrd-skills.git
-cp -R stewrd-skills/skills/* ~/.claude/skills/
+cp -R stewrd-skills/skills/* ~/.claude/skills/     # Claude Code
+cp -R stewrd-skills/skills/* ~/.agents/skills/     # Codex and most other agents
 ```
 
-That installs all five. Each is a self-contained folder (a `SKILL.md` plus its `reference/`
+| Agent | Skills folder (all projects) |
+|---|---|
+| Claude Code | `~/.claude/skills/` |
+| Codex, Cline, Warp, Zed and others | `~/.agents/skills/` |
+| Cursor | `~/.cursor/skills/` |
+| Gemini CLI | `~/.gemini/skills/` |
+| GitHub Copilot | `~/.copilot/skills/` |
+| For one project only | `.agents/skills/` in the project (`.claude/skills/` for Claude Code) |
+
+In the Claude apps, you can also upload a skill folder as a ZIP in your skill settings.
+
+That installs all eight. Each is a self-contained folder (a `SKILL.md` plus its `reference/`
 files), with no dependencies and no build step. To install just one, copy only that folder, for
-example `cp -R stewrd-skills/skills/heritage-brief ~/.claude/skills/`.
+example `cp -R stewrd-skills/skills/heritage-brief ~/.agents/skills/`.
 
 Then invoke a command directly:
 
 ```text
 /heritage-brief          summarise the documents a place has
+/heritage-living-plan    what the plan says about a job or an event
 /heritage-significance   draft or review a Statement of Significance
 /heritage-condition      a condition check from photos
+/heritage-checkup        what a run of records adds up to, and a plan of works
 /heritage-recommend      prioritised conservation works
+/heritage-report-back    a report back for the professionals who plan for the place
 /heritage-assess         the full assessment, end to end
 ```
 
 Or just ask in natural language, such as *"summarise this Conservation Management Plan"* or
-*"what conservation works does this cottage need?"*, and the matching command runs.
+*"we want to repaint the verandah, what does the CMP say?"*, and the matching command runs.
 
 ## Status
 
@@ -213,14 +265,18 @@ Or just ask in natural language, such as *"summarise this Conservation Managemen
 > **Status:** STEWRD Skills is in early access. What works today, what is partial and what's
 > next:
 >
-> - **Works today:** all five commands in Claude Code. Tested end to end on a real 184-page
->   Conservation Management Plan (the Queen Victoria Market CMP, 2003).
+> - **Works today:** all eight commands, written in the open Agent Skills format, so they run in
+>   Claude, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents (tested so far in Claude
+>   Code). The five assessment commands were tested
+>   end to end on a real 184-page Conservation Management Plan (the Queen Victoria Market CMP,
+>   2003).
+> - **New:** `/heritage-checkup`, `/heritage-living-plan` and `/heritage-report-back` come from
+>   the latest research and have not yet been tested on a real place's records.
 > - **Partly there:** worked examples. There is no complete anonymised `heritage-assess` run in
 >   the repository yet.
 > - **Next:** worked examples for a public building and a cultural landscape; a brief that feeds
 >   STEWRD's Catalogue and Place model, now in the demo; CMP drafting support; Aboriginal cultural
->   heritage handled with appropriate care and protocols; frameworks beyond the Burra Charter;
->   AI tools beyond Claude Code. See the [STEWRD roadmap](https://mightytonylun.github.io/stewrd/roadmap.html).
+>   heritage handled with appropriate care and protocols; frameworks beyond the Burra Charter. See the [STEWRD roadmap](https://mightytonylun.github.io/stewrd/roadmap.html).
 >
 > Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
@@ -253,10 +309,13 @@ stewrd-skills/
 ├── scripts/sync-references.sh
 └── skills/
     ├── heritage-brief/        SKILL.md + reference/place_profile.md
+    ├── heritage-living-plan/  SKILL.md + reference/place_profile.md
     ├── heritage-significance/ SKILL.md + reference/significance_assessment.md
     ├── heritage-condition/    SKILL.md + reference/{condition_rubric, heritage_materials}.md
+    ├── heritage-checkup/      SKILL.md + reference/{condition_rubric, heritage_materials}.md
     ├── heritage-recommend/    SKILL.md + reference/heritage_materials.md
-    └── heritage-assess/       SKILL.md + reference/ (all four)
+    ├── heritage-report-back/  SKILL.md + reference/{place_profile, condition_rubric}.md
+    └── heritage-assess/       SKILL.md + reference/ (all four, the master copies)
 ```
 
 Each command bundles the reference files it uses, so every command folder installs and runs on
@@ -275,16 +334,19 @@ the others; `scripts/sync-references.sh --check` reports any copies that have dr
 
 ## STEWRD functions
 
-Each STEWRD function does one job, named for what it does. These commands are the first one.
+Each STEWRD function does one job, named for what it does. Three of them run here, as skills: Read
+your documents, Ask the plan and Report back.
 
 | Function | What it's for | Status | Open |
 |---|---|---|---|
-| **Read your documents**<br><sub>Heritage Document Analyser (A0)</sub> | `/heritage-brief` and the rest of this repository: a plain-English brief, a Place Profile that keeps the documents' own element codes, and the walk-round prompts. Set up once. | Live as a skill | This repository |
+| **Read your documents**<br><sub>Heritage Document Analyser (A0)</sub> | `/heritage-brief`: a plain-English brief, a Place Profile that keeps the documents' own element codes, and the walk-round prompts. Set up once. | Live as a skill | This repository |
+| **Ask the plan** | `/heritage-living-plan`: "I'm about to do X, what applies?" The plan's policies and guidance for that one job or event, with consents and who to ask. | Live as a skill | This repository |
 | **Check a photo**<br><sub>Condition Assessor, formerly Agent 1</sub> | Your logbook of every part you've checked. Take a photo, and the AI rates it with the same four headlines as `/heritage-condition`, says what changed since last time and who should act. You can also **log something** by hand. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-1/) |
 | **Fill in a condition report**<br><sub>Condition Report Digitiser, formerly Agent 2</sub> | Walk round the place one part at a time, ten parts in all, and finish with a report you can print or share. Works offline. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-2/) |
 | **Walk round** | Today's prompts on a phone, ticking off each part of the place. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
-| **What matters most**<br><sub>Maintenance Planner (A3)</sub> | Ranks repairs by urgency, cost and the risk of leaving them. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
-| **Plan the work** | A care plan of small jobs, or deliberate non-action. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
+| **What matters most**<br><sub>Maintenance Planner (A3)</sub> | Ranks repairs by urgency, cost and the risk of leaving them. | Shown in the demo; as a skill in `/heritage-checkup` | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
+| **Plan the work** | A care plan of small jobs, or deliberate non-action. | Shown in the demo; as a skill in `/heritage-checkup` and `/heritage-recommend` | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
+| **Report back** | `/heritage-report-back`: a period of everyday care, sent back to the professionals who plan for the place. | Live as a skill | This repository |
 | **Catalogue**<br><sub>replaces the Archive Organiser (A4)</sub> | Management files, drawings, objects and photos, each linked to the part of the place it is about. | In the demo | [Try it](https://mightytonylun.github.io/stewrd/demo/) |
 | **Place model** | A simple digital model of the place, a light digital twin, that its parts and records hang on. | In the demo | [Try it](https://mightytonylun.github.io/stewrd/demo/) |
 

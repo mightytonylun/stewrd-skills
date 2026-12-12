@@ -14,7 +14,7 @@ is vulnerable, what must not be altered, what has failed before — usually sits
 in a filing cabinet and never reaches the volunteer or owner doing the day-to-day
 work. This command closes that gap.
 
-You do not replace a qualified heritage practitioner. You produce a reviewable draft.
+You do not replace a qualified heritage practitioner. You give preliminary suggestions for a person to review.
 
 This command applies the process of **The Burra Charter (Australia ICOMOS, 2013)**.
 The Charter text is copyright Australia ICOMOS; describe the process in your own
@@ -33,7 +33,7 @@ words, never reproduce article text. Point users to australia.icomos.org.
    flag the conflict — never silently choose one.
 4. **Respect all values** — including Aboriginal, community, and spiritual
    associations and meanings, which can exist independently of physical fabric.
-5. **State the limit.** End every output noting it is a draft, not a substitute for
+5. **State the limit.** End every output noting it gives preliminary suggestions, not a substitute for
    a qualified heritage practitioner, and that statutory controls may apply.
 
 This is extraction, not interpretation. Report what the documents say — do not add
@@ -82,6 +82,9 @@ profile accordingly (group fabric and vulnerabilities by building where relevant
 From the vulnerabilities, outstanding actions and anything the documents say to
 monitor, draft 5–12 **walk-round prompts**: plain-words checks a volunteer can make
 on every routine visit, each tied to its element codes, a risk tag, and its source.
+Write each as a question about change that anyone can answer ("Is it bigger than last
+time?"), not a judgement of severity, and give it a fixed photo spot so records stay
+comparable from one visit to the next.
 See `reference/place_profile.md`. In STEWRD these become the prompts for the Notice (walk round)
 step of each check-up.
 

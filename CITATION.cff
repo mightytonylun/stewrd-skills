@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use or discuss this skill pack in research, please cite it as below."
-title: "STEWRD Skills: Burra Charter heritage conservation skills for Claude Code"
+title: "STEWRD Skills: Burra Charter heritage conservation skills for AI agents"
 type: software
 authors:
   - family-names: Zhu
@@ -15,5 +15,6 @@ keywords:
   - statement of significance
   - condition assessment
   - Claude skill
+  - agent skills
   - NRRT
   - STEWRD

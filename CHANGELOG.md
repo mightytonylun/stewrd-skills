@@ -4,6 +4,19 @@ Changes to STEWRD Skills (formerly the heritage-copilot skill pack).
 
 ## Latest
 
+- Three new commands from the latest research: `/heritage-checkup` reads a run of dated records
+  (such as a Check a photo logbook export) and says where the place is steady or drifting, what
+  matters most and a plan of works; `/heritage-living-plan` sorts a CMP's policies by activity so
+  anyone can ask "I'm about to do X, what applies?"; `/heritage-report-back` turns everyday care
+  into a report back for the professionals who plan for the place.
+- `/heritage-brief` writes walk-round prompts as questions about change ("Is it bigger than last
+  time?") with a fixed photo spot. `/heritage-condition` adds "Changed since last time".
+  `/heritage-recommend` and `/heritage-assess` mark each action act or call, write Keep watching
+  as a decision with a trigger, and group the plan into Now, Before winter, This year and Keep
+  watching.
+- Install steps for any agent that reads Agent Skills (Claude, Codex, Cursor, Gemini CLI, GitHub
+  Copilot and others), including `npx skills add mightytonylun/stewrd-skills`.
+- Every command now says it gives "preliminary suggestions" rather than a draft.
 - Links to the STEWRD Tools page, and a Get in touch section with LinkedIn for people who don't
   use GitHub. The commercial-use contact and ATTRIBUTION.md point there too.
 - No more GitHub Releases: the Release badge and links are gone. Install by cloning the
