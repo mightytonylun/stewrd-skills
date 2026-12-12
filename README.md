@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://mightytonylun.github.io/stewrd/"><img alt="Part of STEWRD" src="https://img.shields.io/badge/Part%20of-STEWRD-23201C?style=flat-square"></a>
-  <a href="https://github.com/mightytonylun/stewrd-skills/releases"><img alt="Release" src="https://img.shields.io/github/v/release/mightytonylun/stewrd-skills?style=flat-square&color=5A534A&label=Release"></a>
+  <img alt="Status: early access" src="https://img.shields.io/badge/Status-Early%20access-5A534A?style=flat-square">
   <img alt="Framework: Burra Charter 2013" src="https://img.shields.io/badge/Framework-Burra%20Charter%202013-5A534A?style=flat-square">
   <img alt="Runs in Claude Code" src="https://img.shields.io/badge/Runs%20in-Claude%20Code-5A534A?style=flat-square">
   <a href="LICENSE.md"><img alt="Licence: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-5A534A?style=flat-square"></a>
@@ -208,7 +208,7 @@ Or just ask in natural language, such as *"summarise this Conservation Managemen
 ## Status
 
 > [!IMPORTANT]
-> **Status:** STEWRD Skills is an early release. What works today, what is partial and what's
+> **Status:** STEWRD Skills is in early access. What works today, what is partial and what's
 > next:
 >
 > - **Works today:** all five commands in Claude Code. Tested end to end on a real 184-page
@@ -220,7 +220,7 @@ Or just ask in natural language, such as *"summarise this Conservation Managemen
 >   heritage handled with appropriate care and protocols; frameworks beyond the Burra Charter;
 >   AI tools beyond Claude Code. See the [STEWRD roadmap](https://mightytonylun.github.io/stewrd/roadmap.html).
 >
-> Release notes are in [CHANGELOG.md](CHANGELOG.md).
+> Changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 **Use with care.** The commands are a copilot, not a conservator.
 

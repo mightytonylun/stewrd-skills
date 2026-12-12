@@ -1,9 +1,11 @@
 # Changelog
 
-Release notes for STEWRD Skills (formerly the heritage-copilot skill pack).
+Changes to STEWRD Skills (formerly the heritage-copilot skill pack).
 
-## Unreleased
+## Latest
 
+- No more GitHub Releases: the Release badge and links are gone. Install by cloning the
+  repository, as before.
 - Matched STEWRD's new main line (12 December 2026): STEWRD helps the people who look after
   heritage places turn the records they already have into a clear next step for care. "Logbook"
   is now only the name of Check a photo's logbook, not the product description. Banner,
