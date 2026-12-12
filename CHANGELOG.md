@@ -4,6 +4,18 @@ Release notes for STEWRD Skills (formerly the heritage-copilot skill pack).
 
 ## Unreleased
 
+- Brought up to date with today's STEWRD (12 December 2026). The README now leads with STEWRD's
+  framing, a logbook for a place that tells you what to look after next, and why; shows where
+  each command fits in **NRRT** (Notice, Record, Read, Tend); and adds a "What comes after the
+  archive?" section matching the STEWRD research record.
+- Numbered agents replaced by plain function names: Read your documents (this repository),
+  Check a photo, Fill in a condition report, Walk round, Log something, What matters most and
+  Plan the work, plus the planned Catalogue and Place model.
+- README restyled like the STEWRD README: tile banner, NRRT steps and dividers with light and
+  dark versions (`docs/readme/`), and badges in the STEWRD palette. Links point to the current
+  site.
+- Reference files name STEWRD's Check a photo instead of "Agent 1", and the walk-round prompts
+  are tied to the Notice (walk round) step. The commands work as before.
 - Renamed from `heritage-copilot-skill` to `stewrd-skills`, and from "heritage-copilot skill
   pack" to "STEWRD Skills". The commands keep their names (`/heritage-brief` and the rest).
 - README rearranged to match STEWRD Heritage Copilot: a status box, the STEWRD family table and
