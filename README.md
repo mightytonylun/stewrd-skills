@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.png">
-    <img src="docs/readme/banner-light.png" alt="STEWRD Skills: read your documents, the setup step of a logbook for a place that tells you what to look after next, and why" width="100%">
+    <img src="docs/readme/banner-light.png" alt="STEWRD Skills. Read your documents: turn the records a heritage place already has into a clear next step for care." width="100%">
   </picture>
 </h1>
 
@@ -34,9 +34,10 @@
 > Volunteers who open a historic house a couple of days a week, owners who inherited a listed
 > home, committees that keep up a local landmark, and council officers who manage heritage assets
 > without specialist training. STEWRD Skills is the **Read your documents** function of
-> [STEWRD](https://mightytonylun.github.io/stewrd/): a professional runs it once, and its brief and walk-round prompts set up the
-> logbook a custodian keeps on every visit. It works for any kind of place and runs on its own in
-> Claude Code.
+> [STEWRD](https://mightytonylun.github.io/stewrd/), which helps the people who look after heritage places turn the records they
+> already have into a clear next step for care. A professional runs these commands once; the brief
+> and walk-round prompts they draft set up every later visit. They work for any kind of place and
+> run on their own in Claude Code.
 
 <p align="center">
   <a href="#where-it-fits-notice-record-read-tend">Notice, Record, Read, Tend</a>&nbsp;&nbsp;&nbsp;
@@ -215,7 +216,7 @@ Or just ask in natural language, such as *"summarise this Conservation Managemen
 > - **Partly there:** worked examples. There is no complete anonymised `heritage-assess` run in
 >   the repository yet.
 > - **Next:** worked examples for a public building and a cultural landscape; a brief that feeds
->   STEWRD's planned Catalogue and Place model; CMP drafting support; Aboriginal cultural
+>   STEWRD's Catalogue and Place model, now in the demo; CMP drafting support; Aboriginal cultural
 >   heritage handled with appropriate care and protocols; frameworks beyond the Burra Charter;
 >   AI tools beyond Claude Code. See the [STEWRD roadmap](https://mightytonylun.github.io/stewrd/roadmap.html).
 >
@@ -246,7 +247,7 @@ accepted under the same licence.
 ```text
 stewrd-skills/
 ├── README.md, CHANGELOG.md, LICENSE.md, NOTICE, ATTRIBUTION.md, CITATION.cff
-├── docs/readme/   banner, steps and divider images for this README
+├── docs/readme/   banner, steps, divider and social preview images
 ├── scripts/sync-references.sh
 └── skills/
     ├── heritage-brief/        SKILL.md + reference/place_profile.md
@@ -277,13 +278,13 @@ Each STEWRD function does one job, named for what it does. These commands are th
 | Function | What it's for | Status | Open |
 |---|---|---|---|
 | **Read your documents**<br><sub>Heritage Document Analyser (A0)</sub> | `/heritage-brief` and the rest of this repository: a plain-English brief, a Place Profile that keeps the documents' own element codes, and the walk-round prompts. Set up once. | Live as a skill | This repository |
-| **Check a photo**<br><sub>Condition Assessor, formerly Agent 1</sub> | Photograph a part of the place; the AI rates it with the same four headlines as `/heritage-condition`. Includes **your logbook**, where you can also **log something** by hand. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-1/) |
-| **Fill in a condition report**<br><sub>Condition Report Digitiser, formerly Agent 2</sub> | A guided ten-section form for the site visit. Works offline. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-2/) |
+| **Check a photo**<br><sub>Condition Assessor, formerly Agent 1</sub> | Your logbook of every part you've checked. Take a photo, and the AI rates it with the same four headlines as `/heritage-condition`, says what changed since last time and who should act. You can also **log something** by hand. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-1/) |
+| **Fill in a condition report**<br><sub>Condition Report Digitiser, formerly Agent 2</sub> | Walk round the place one part at a time, ten parts in all, and finish with a report you can print or share. Works offline. | Live | [Open](https://mightytonylun.github.io/stewrd/agent-2/) |
 | **Walk round** | Today's prompts on a phone, ticking off each part of the place. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
 | **What matters most**<br><sub>Maintenance Planner (A3)</sub> | Ranks repairs by urgency, cost and the risk of leaving them. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
 | **Plan the work** | A care plan of small jobs, or deliberate non-action. | Shown in the demo | [Demo](https://mightytonylun.github.io/stewrd/demo/) |
-| **Catalogue**<br><sub>replaces the Archive Organiser (A4)</sub> | Management files, drawings, objects and photos, each linked to the part of the place it is about. | Planned | |
-| **Place model** | A simple digital model of the place, a light digital twin, that its parts and records hang on. | Planned | |
+| **Catalogue**<br><sub>replaces the Archive Organiser (A4)</sub> | Management files, drawings, objects and photos, each linked to the part of the place it is about. | In the demo | [Try it](https://mightytonylun.github.io/stewrd/demo/) |
+| **Place model** | A simple digital model of the place, a light digital twin, that its parts and records hang on. | In the demo | [Try it](https://mightytonylun.github.io/stewrd/demo/) |
 
 The [STEWRD site](https://mightytonylun.github.io/stewrd/) has the tools, the Waller House demo, the
 [research record](https://mightytonylun.github.io/stewrd/research.html) and the [roadmap](https://mightytonylun.github.io/stewrd/roadmap.html). The code is at
