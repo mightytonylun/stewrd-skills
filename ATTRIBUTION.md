@@ -3,7 +3,8 @@
 Sources that STEWRD Skills draws on, item by item. They keep their own terms and are not covered
 by this repository's licence ([LICENSE.md](LICENSE.md)). If you hold rights in anything here and
 something is wrong or missing, please
-[open an issue](https://github.com/mightytonylun/stewrd-skills/issues).
+[open an issue](https://github.com/mightytonylun/stewrd-skills/issues) or
+[message me on LinkedIn](https://www.linkedin.com/in/yilun-zhu-archipadawan).
 
 ## Sources drawn on
 

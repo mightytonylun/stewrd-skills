@@ -21,9 +21,11 @@
 <p align="center">
   <a href="#install"><b>Install</b></a>&nbsp;&nbsp;&nbsp;
   <a href="https://mightytonylun.github.io/stewrd/">Open the STEWRD site</a>&nbsp;&nbsp;&nbsp;
+  <a href="https://mightytonylun.github.io/stewrd/tools.html">All tools</a>&nbsp;&nbsp;&nbsp;
   <a href="https://mightytonylun.github.io/stewrd/agent-1/">Check a photo</a>&nbsp;&nbsp;&nbsp;
   <a href="https://mightytonylun.github.io/stewrd/demo/">Waller House demo</a>&nbsp;&nbsp;&nbsp;
   <a href="https://mightytonylun.github.io/stewrd/research.html">Research</a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/yilun-zhu-archipadawan">Get in touch</a>&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/mightytonylun/stewrd">STEWRD on GitHub</a>
 </p>
 
@@ -286,7 +288,7 @@ Each STEWRD function does one job, named for what it does. These commands are th
 | **Catalogue**<br><sub>replaces the Archive Organiser (A4)</sub> | Management files, drawings, objects and photos, each linked to the part of the place it is about. | In the demo | [Try it](https://mightytonylun.github.io/stewrd/demo/) |
 | **Place model** | A simple digital model of the place, a light digital twin, that its parts and records hang on. | In the demo | [Try it](https://mightytonylun.github.io/stewrd/demo/) |
 
-The [STEWRD site](https://mightytonylun.github.io/stewrd/) has the tools, the Waller House demo, the
+The [STEWRD site](https://mightytonylun.github.io/stewrd/) has [all the tools](https://mightytonylun.github.io/stewrd/tools.html), the Waller House demo, the
 [research record](https://mightytonylun.github.io/stewrd/research.html) and the [roadmap](https://mightytonylun.github.io/stewrd/roadmap.html). The code is at
 [github.com/mightytonylun/stewrd](https://github.com/mightytonylun/stewrd).
 
@@ -297,6 +299,10 @@ The [STEWRD site](https://mightytonylun.github.io/stewrd/) has the tools, the Wa
   </picture>
 </p>
 
+## Get in touch
+
+Questions, or a place you'd like a Heritage Stewardship Model for? [Message me on LinkedIn](https://www.linkedin.com/in/yilun-zhu-archipadawan).
+
 ## Licence and credits
 
 STEWRD Skills is licensed under
@@ -304,7 +310,7 @@ STEWRD Skills is licensed under
 (CC BY-NC-SA 4.0). You may use, share and adapt it for non-commercial purposes, provided you
 credit the author and release adaptations under the same licence. Commercial use, such as paid
 consulting work or building it into a product, is not covered; for that,
-[contact the author](https://github.com/mightytonylun). Versions up to and including v0.3 were
+[contact the author](https://www.linkedin.com/in/yilun-zhu-archipadawan). Versions up to and including v0.3 were
 released as the heritage-copilot skill pack under the MIT License, and those copies remain under
 MIT. Copyright (c) 2026 Yilun Zhu. Required notices are in [NOTICE](NOTICE).
 
