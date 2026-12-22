@@ -4,6 +4,8 @@ Changes to STEWRD Skills (formerly the heritage-copilot skill pack).
 
 ## Latest
 
+- Install steps for the Claude apps now say to upload the whole skill folder, including
+  `reference/`, and that Claude Code picks up skills saved to the same account.
 - Three new commands from the latest research: `/heritage-checkup` reads a run of dated records
   (such as a Check a photo logbook export) and says where the place is steady or drifting, what
   matters most and a plan of works; `/heritage-living-plan` sorts a CMP's policies by activity so

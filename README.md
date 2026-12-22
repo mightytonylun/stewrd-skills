@@ -237,7 +237,11 @@ cp -R stewrd-skills/skills/* ~/.agents/skills/     # Codex and most other agents
 | GitHub Copilot | `~/.copilot/skills/` |
 | For one project only | `.agents/skills/` in the project (`.claude/skills/` for Claude Code) |
 
-In the Claude apps, you can also upload a skill folder as a ZIP in your skill settings.
+In the Claude apps, you can also upload a skill folder as a ZIP in your skill settings. Zip the
+**whole folder**, including `reference/`: a `SKILL.md` on its own installs without an error, but
+the command then runs without its condition rubric, materials guide or assessment method. If you
+sign in to Claude Code with the same account, it picks up those skills too, so there's no need to
+copy them in by hand as well.
 
 That installs all eight. Each is a self-contained folder (a `SKILL.md` plus its `reference/`
 files), with no dependencies and no build step. To install just one, copy only that folder, for
